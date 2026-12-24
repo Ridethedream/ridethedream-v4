@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ridethedream.it/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/en/tours</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/tours"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/tours"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/tours"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/tours"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it/tours</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/tours"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/tours"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/tours"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/tours"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de/tours</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/tours"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/tours"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/tours"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/tours"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/en/guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/guide"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/guide"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it/guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/guide"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/guide"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de/guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/guide"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/guide"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/about"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/about"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/about"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/about"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/en/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/gallery"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/gallery"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/gallery"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/en/contacts</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/contacts"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/contacts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/contacts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/contacts"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it/contacts</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/contacts"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/contacts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/contacts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/contacts"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de/contacts</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/contacts"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/contacts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/contacts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/contacts"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/privacy"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/privacy"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/privacy"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/en/cookies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/cookies"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/cookies"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/cookies"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/it/cookies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/cookies"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/cookies"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/cookies"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://ridethedream.it/de/cookies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ridethedream.it/en/cookies"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ridethedream.it/it/cookies"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ridethedream.it/de/cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ridethedream.it/en/cookies"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.2</priority>
+  </url>
+</urlset>

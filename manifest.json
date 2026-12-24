@@ -1,0 +1,12 @@
+{
+  "short_name": "Ride The Dream",
+  "name": "Ride The Dream – MTB Tours & Shuttle Finale Ligure",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ],
+  "start_url": "/en",
+  "display": "standalone",
+  "theme_color": "#0A0A0B",
+  "background_color": "#0A0A0B"
+}
